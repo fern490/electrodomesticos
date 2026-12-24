@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Enchufe</title>
+<meta name="claude:search" content="Página de ejemplo de una tienda de electrodomésticos con una cocina ilustrada interactiva: se abre la heladera, gira el lavarropas y se apaga la luz. Tiene catálogo con buscador y filtros, y una lista de consulta que se envía por WhatsApp. Colores amarillo manteca, azul y rojo tomate.">
+<meta name="description" content="Electrodomésticos para tu casa. Elegí los productos y consultanos por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<a class="saltar" href="#catalogo">Ir al catálogo</a>
+
+<header class="barra">
+  <div class="ancho">
+    <a class="marca" href="#inicio">Casa Enchufe</a>
+    <nav aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#comprar">Cómo comprar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="boton" id="abrir-lista" type="button">Mi lista <span id="contador">0</span></button>
+  </div>
+</header>
+
+<main>
+<section class="portada" id="inicio">
+  <div class="ancho">
+    <div class="texto">
+      <h1>Electrodomésticos que hacen andar tu casa</h1>
+      <p>Mirá el catálogo, armá tu lista y consultanos por WhatsApp.</p>
+      <a class="boton grande" href="#catalogo">Ver catálogo</a>
+      <p class="pista" id="pista" aria-live="polite">Probá la cocina: tocá los aparatos o apagá la lámpara.</p>
+    </div>
+
+    <svg class="cocina" viewBox="0 0 640 540" role="group" aria-label="Cocina interactiva">
+      <!-- luz de la lámpara -->
+      <path class="haz" d="M392 118 L250 500 H610 L468 118Z"/>
+      <!-- estante -->
+      <rect x="252" y="196" width="112" height="10" rx="3" fill="#14235c"/>
+      <rect x="264" y="160" width="24" height="36" rx="5" fill="#f2452e"/><rect x="266" y="153" width="20" height="9" rx="3" fill="#14235c"/>
+      <rect x="296" y="168" width="22" height="28" rx="5" fill="#fff"/><rect x="298" y="161" width="18" height="9" rx="3" fill="#14235c"/>
+      <path d="M330 196h24l-3-20h-18z" fill="#2f55d9"/><path d="M342 178c-16-6-14-24-10-28 8 6 11 14 10 28 0-16 6-24 15-26 1 14-5 24-15 26z" fill="#2e8b57"/>
+
+      <!-- heladera -->
+      <g class="aparato" data-tipo="heladera" role="button" tabindex="0" aria-pressed="false" aria-label="Heladera">
+        <rect x="44" y="492" width="20" height="12" fill="#14235c"/><rect x="186" y="492" width="20" height="12" fill="#14235c"/>
+        <rect x="30" y="110" width="190" height="386" rx="22" fill="#c9341f"/>
+        <rect x="42" y="122" width="166" height="362" rx="13" fill="#e9f6ff"/>
+        <g fill="#a9cfe6"><rect x="42" y="212" width="166" height="6"/><rect x="42" y="300" width="166" height="6"/><rect x="42" y="388" width="166" height="6"/></g>
+        <rect x="62" y="158" width="26" height="54" rx="5" fill="#fff" stroke="#2f55d9" stroke-width="4"/>
+        <circle cx="122" cy="196" r="16" fill="#f2452e"/><circle cx="154" cy="196" r="16" fill="#f59a23"/>
+        <path d="M66 300v-20q34-26 68 0v20z" fill="#ffc93c"/><rect x="156" y="256" width="26" height="44" rx="6" fill="#2e8b57"/>
+        <rect x="60" y="352" width="66" height="36" rx="6" fill="#2f55d9"/><path d="M142 388q-6-32 20-34 26 2 20 34z" fill="#8a4fbf"/>
+        <rect x="58" y="414" width="134" height="56" rx="8" fill="#cfe7f5"/><circle cx="86" cy="440" r="13" fill="#2e8b57"/><circle cx="116" cy="442" r="13" fill="#f2452e"/><circle cx="148" cy="440" r="13" fill="#f59a23"/>
+        <g class="puerta">
+          <rect x="30" y="110" width="190" height="386" rx="22" fill="#f2452e"/>
+          <path d="M30 236h190" stroke="#c9341f" stroke-width="5"/>
+          <rect x="190" y="170" width="11" height="48" rx="5.500" fill="#fff"/><rect x="190" y="256" width="11" height="92" rx="5.500" fill="#fff"/>
+          <path d="M48 150q0-22 20-22" fill="none" stroke="#ff8b78" stroke-width="7" stroke-linecap="round"/>
+          <rect x="76" y="280" width="44" height="50" fill="#fff" transform="rotate(-5 98 305)"/><circle cx="97" cy="282" r="5" fill="#14235c"/>
+          <path d="M84 300h26M85 310h20" stroke="#14235c" stroke-width="3" transform="rotate(-5 98 305)"/>
+        </g>
+      </g>
+
+      <!-- mesada -->
+      <rect x="236" y="318" width="384" height="16" rx="4" fill="#14235c"/>
+
+      <!-- lavarropas -->
+      <g class="aparato" data-tipo="lavarropas" role="button" tabindex="0" aria-pressed="false" aria-label="Lavarropas">
+        <g class="tiembla">
+          <rect x="246" y="334" width="172" height="164" rx="8" fill="#fff"/>
+          <rect x="246" y="334" width="172" height="34" rx="8" fill="#dfe6fb"/>
+          <circle cx="270" cy="351" r="9" fill="#2f55d9"/><rect x="290" y="345" width="44" height="12" rx="3" fill="#14235c"/><circle class="led" cx="400" cy="351" r="5" fill="#9aa6d6"/>
+          <circle cx="332" cy="432" r="56" fill="#2f55d9"/><circle cx="332" cy="432" r="43" fill="#bfe3f7"/>
+          <g class="tambor">
+            <path d="M297 440q18-20 34-4t36-6q-2 32-34 34-30-2-36-24z" fill="#f2452e"/>
+            <path d="M306 418q14-20 32-14l-6 22z" fill="#ffc93c"/><path d="M346 404q18 6 20 22l-22-2z" fill="#8a4fbf"/>
+            <circle cx="322" cy="444" r="4" fill="#fff"/><circle cx="344" cy="450" r="4" fill="#fff"/>
+          </g>
+          <path d="M306 410q8-12 20-14" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+        </g>
+      </g>
+
+      <!-- cocina / horno -->
+      <g class="aparato" data-tipo="cocina" role="button" tabindex="0" aria-pressed="false" aria-label="Horno">
+        <rect x="430" y="334" width="180" height="164" rx="8" fill="#2f55d9"/>
+        <g fill="#fff"><circle cx="456" cy="354" r="8"/><circle cx="484" cy="354" r="8"/><circle cx="556" cy="354" r="8"/><circle cx="584" cy="354" r="8"/></g>
+        <rect x="450" y="376" width="140" height="8" rx="4" fill="#fff"/>
+        <rect class="vidrio" x="450" y="394" width="140" height="84" rx="8" fill="#14235c"/>
+        <path d="M456 456h128" stroke="#8fa3e8" stroke-width="3"/>
+        <path d="M484 454h72l-7-18h-58z" fill="#f59a23"/><path class="torta" d="M488 437q4-19 32-19t32 19z" fill="#8c4a1f"/>
+      </g>
+
+      <!-- pava -->
+      <g class="aparato" data-tipo="pava" role="button" tabindex="0" aria-pressed="false" aria-label="Pava eléctrica">
+        <g class="vapor" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M534 222q-10-12 0-24t0-24"/><path d="M552 222q-10-12 0-24t0-24"/></g>
+        <rect x="546" y="308" width="68" height="10" rx="4" fill="#14235c"/>
+        <path d="M550 308l7-66h46l7 66z" fill="#f2452e"/><path d="M557 252l-20-12 20-4z" fill="#f2452e"/>
+        <path d="M558 242q22-16 44 0z" fill="#c9341f"/><circle cx="580" cy="231" r="5" fill="#14235c"/>
+        <path d="M604 254q24 4 16 40h-12" fill="none" stroke="#14235c" stroke-width="8" stroke-linecap="round"/>
+        <rect x="574" y="264" width="10" height="34" rx="5" fill="#bfe3f7"/>
+      </g>
+
+      <!-- licuadora -->
+      <g class="aparato" data-tipo="licuadora" role="button" tabindex="0" aria-pressed="false" aria-label="Licuadora">
+        <path d="M268 318l7-32h42l7 32z" fill="#2f55d9"/><circle cx="296" cy="303" r="7" fill="#fff"/>
+        <path d="M264 216h64l-10 70h-44z" fill="#e9f6ff"/>
+        <g class="jugo"><path d="M267 240q14-7 29 0t29 0l-7 44h-44z" fill="#f59a23"/><circle cx="286" cy="258" r="4" fill="#ffe08a"/><circle cx="303" cy="268" r="4" fill="#ffe08a"/></g>
+        <rect x="260" y="208" width="72" height="10" rx="4" fill="#14235c"/>
+      </g>
+
+      <!-- lámpara -->
+      <g class="aparato lampara" data-tipo="luz" role="button" tabindex="0" aria-pressed="false" aria-label="Lámpara: apagar o prender la luz">
+        <rect x="370" y="0" width="120" height="180" fill="transparent"/>
+        <path d="M430 0v62" stroke="currentColor" stroke-width="5"/>
+        <path d="M382 118q4-58 48-58t48 58z" fill="#2f55d9"/><path class="foco" d="M414 118a16 16 0 0 0 32 0z" fill="#fff"/>
+        <path class="cordon" d="M464 118v44" stroke="currentColor" stroke-width="3"/><circle class="cordon" cx="464" cy="166" r="6" fill="#f2452e"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<section class="catalogo ancho" id="catalogo">
+  <div class="cabeza">
+    <h2>Catálogo</h2>
+    <p>Productos y precios de ejemplo.</p>
+  </div>
+  <div class="controles">
+    <label class="campo">Buscar<input id="buscar" type="search" placeholder="Ej.: heladera" autocomplete="off"></label>
+    <label class="campo">Ordenar<select id="ordenar"><option value="">Destacados</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option></select></label>
+    <div class="filtros" id="filtros" role="group" aria-label="Categorías"></div>
+  </div>
+  <p class="resultado" id="resultado" aria-live="polite"></p>
+  <div class="grilla" id="grilla"></div>
+</section>
+
+<section class="comprar" id="comprar">
+  <div class="ancho">
+    <h2>Cómo comprar</h2>
+    <ol>
+      <li><h3>Armá tu lista</h3><p>Agregá los productos que te interesan. No hace falta registrarse.</p></li>
+      <li><h3>Mandala por WhatsApp</h3><p>El mensaje se escribe solo, con los productos y el total estimado.</p></li>
+      <li><h3>Coordinamos</h3><p>Te confirmamos stock, forma de pago y entrega o retiro.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="contacto" id="contacto">
+  <div class="ancho">
+    <div>
+      <h2>¿No sabés cuál elegir?</h2>
+      <p>Contanos el espacio que tenés y cuántos son en casa, y te ayudamos.</p>
+      <a class="boton grande" id="wa-contacto" href="#" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+    <dl id="datos"></dl>
+  </div>
+</section>
+</main>
+
+<footer><div class="ancho"><span class="marca">Casa Enchufe</span><span>Sitio de ejemplo. Nombre, productos y datos de contacto ficticios.</span></div></footer>
+
+<dialog id="lista" aria-labelledby="titulo-lista">
+  <div class="cabeza"><h2 id="titulo-lista">Mi lista</h2><button class="cerrar" id="cerrar-lista" type="button" aria-label="Cerrar lista">×</button></div>
+  <div id="items"></div>
+  <div class="pie" id="pie-lista"><p>Total estimado <strong id="total"></strong></p><a class="boton grande" id="wa-lista" href="#" target="_blank" rel="noopener">Consultar por WhatsApp</a></div>
+</dialog>
+
+<script src="js/productos.js"></script>
+<script src="js/dibujos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
